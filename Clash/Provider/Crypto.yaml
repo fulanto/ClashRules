@@ -10,8 +10,6 @@ payload:
   - DOMAIN-SUFFIX,bitmex.com
   - DOMAIN-SUFFIX,bitstamp.net
   - DOMAIN-SUFFIX,bittrex.com
-  - DOMAIN-SUFFIX,bybit.com
-  - DOMAIN-SUFFIX,bybit.eu
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coincheck.com
   - DOMAIN-SUFFIX,coinone.co.kr
@@ -38,6 +36,9 @@ payload:
   - DOMAIN-SUFFIX,zkscan.io
   - DOMAIN-SUFFIX,zksync.io
   - DOMAIN-SUFFIX,boba.network
+
+  # > Bybit
+  - DOMAIN-SUFFIX,bybit.eu
   - DOMAIN-SUFFIX,monitor-frontend-collector.a.bybit-aws.com
   - DOMAIN-SUFFIX,bybit.com
   - DOMAIN-SUFFIX,bybit.biz
@@ -45,6 +46,27 @@ payload:
   - DOMAIN-SUFFIX,byabcde.com
   - DOMAIN-SUFFIX,byapps.net
   - DOMAIN-SUFFIX,byd3c3.com
+  - DOMAIN-SUFFIX,bycsi.com
+  - DOMAIN-SUFFIX,bytick.com
+  - DOMAIN-SUFFIX,byapis.com
+  - DOMAIN-SUFFIX,bycbe.com
+  - DOMAIN-SUFFIX,bymj.io
+  - DOMAIN-SUFFIX,bybit-global.com
+  - DOMAIN-SUFFIX,bybit.cloud
+  - DOMAIN-SUFFIX,bybitglobal.com
+  - DOMAIN-SUFFIX,bybit.ae
+  - DOMAIN-SUFFIX,bybit.tr
+  - DOMAIN-SUFFIX,bybit.kz
+  - DOMAIN-SUFFIX,bybitgeorgia.ge
+  - DOMAIN-SUFFIX,bybit.id
+  - DOMAIN,bybit-exchange.github.io
+  - DOMAIN,bybit.ada.support
+  - DOMAIN,api.manepa.jp
+  - DOMAIN,api-testnet.manepa.jp
+  - DOMAIN,stream.manepa.jp
+  - DOMAIN,api.spark-fintech.com
+  - DOMAIN,api-testnet.spark-fintech.com
+  - DOMAIN,stream.spark-fintech.com
 
   # > Binance
   - DOMAIN-SUFFIX,binance.cc
@@ -82,6 +104,20 @@ payload:
   - DOMAIN-SUFFIX,bnappzh.mobi
   - DOMAIN-SUFFIX,bsc.getblock.io
   - DOMAIN-SUFFIX,bscscan.com
+  - DOMAIN-SUFFIX,bmwweb.solutions
+  - DOMAIN-SUFFIX,bnappweb.black
+  - DOMAIN-SUFFIX,bnbchain.org
+  - DOMAIN-SUFFIX,bsappapi.cc
+  - DOMAIN-SUFFIX,bsappapi.com
+  - DOMAIN-SUFFIX,bscdnweb.com
+  - DOMAIN-SUFFIX,nftstatic.com
+  - DOMAIN-SUFFIX,saasexch.cc
+  - DOMAIN-SUFFIX,saasexch.co
+  - DOMAIN-SUFFIX,saasexch.com
+  - DOMAIN-SUFFIX,saasexch.info
+  - DOMAIN-SUFFIX,saasexch.io
+  - DOMAIN,zftksc.cdn-settings.appsflyersdk.com
+  - DOMAIN,zftksc.launches.appsflyersdk.com
   - PROCESS-NAME,Binance.exe
   - DOMAIN-KEYWORD,binance
 
