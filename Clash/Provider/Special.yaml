@@ -7,7 +7,6 @@ payload:
   - DOMAIN,apptrailers.itunes.apple.com
   - DOMAIN,gs-loc-cn.apple.com
   - DOMAIN,iosapps.itunes.apple.com
-  - DOMAIN,music.apple.com
   - DOMAIN,mvod.itunes.apple.com
   - DOMAIN,osxapps.itunes.apple.com
   - DOMAIN,supportdownload.apple.com

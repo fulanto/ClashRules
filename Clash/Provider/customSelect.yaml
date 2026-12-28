@@ -93,3 +93,7 @@ payload:
   - DOMAIN-SUFFIX,lovable.dev
   - DOMAIN-SUFFIX,lovablelabs.pxf.io
   - DOMAIN-SUFFIX,lovableproject.com
+
+  # Skylarkia / GacCode
+  - DOMAIN-SUFFIX,skylarkia.com
+  - DOMAIN-SUFFIX,gaccodeapi.com
