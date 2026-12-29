@@ -174,8 +174,6 @@ payload:
   - IP-CIDR,138.2.109.147/32,no-resolve
   # 阿什布1号
   - IP-CIDR,129.213.17.26/32,no-resolve
-  # 阿布扎比
-  - IP-CIDR,129.151.157.154/32,no-resolve
   # 首尔一号
   - IP-CIDR,146.56.47.29/32,no-resolve
   # SG2
