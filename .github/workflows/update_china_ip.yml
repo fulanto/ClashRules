@@ -17,6 +17,8 @@ jobs:
         cat delegated-apnic-latest | awk -F '|' '/CN/&&/ipv4/ {print $4 "/" 32-log($5)/log(2)}' > raw_ips.txt
         echo "payload:" > "Clash/Provider/Domestic IPs.yaml"
         cat raw_ips.txt | awk '{print "  - IP-CIDR,"$1}' >> "Clash/Provider/Domestic IPs.yaml"
+        echo "payload:" > "Clash/Provider/Domestic_IPs_CIDR.yaml"
+        cat raw_ips.txt | awk '{print "  - "$1}' >> "Clash/Provider/Domestic_IPs_CIDR.yaml"
         rm -f delegated-apnic-latest raw_ips.txt
 
     - name: Commit and push
