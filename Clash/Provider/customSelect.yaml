@@ -97,3 +97,17 @@ payload:
   # Skylarkia / GacCode
   - DOMAIN-SUFFIX,skylarkia.com
   - DOMAIN-SUFFIX,gaccodeapi.com
+
+  # Coinbase
+  - DOMAIN-SUFFIX,coinbase.com
+  - DOMAIN-SUFFIX,coinbase.cloud
+  - DOMAIN-SUFFIX,coinbase.org
+  - DOMAIN-SUFFIX,coinbase.dev
+  - DOMAIN-SUFFIX,coinbasecdn.net
+  - DOMAIN-SUFFIX,cbstatic.net
+  - DOMAIN-SUFFIX,cbstatic.com
+  - DOMAIN-SUFFIX,cbhq.net
+  - DOMAIN-SUFFIX,cb.id
+  - DOMAIN-SUFFIX,base.org
+  - DOMAIN-SUFFIX,base.app
+  - DOMAIN-SUFFIX,gdax.com
