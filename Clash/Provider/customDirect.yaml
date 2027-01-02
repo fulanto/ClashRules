@@ -143,6 +143,11 @@ payload:
   - DOMAIN-SUFFIX,gjzq.com.cn
   - DOMAIN-SUFFIX,yongjinbao.com.cn
 
+  # 中信银行（国际） / inMotion
+  - DOMAIN-SUFFIX,cncbinternational.com
+  - DOMAIN-SUFFIX,cncbi.com.hk
+  - DOMAIN-SUFFIX,cncbi.cn
+
   # WeChat domestic services and article assets
   - DOMAIN-SUFFIX,weixin.com
   - DOMAIN-SUFFIX,weixin.qq.com
