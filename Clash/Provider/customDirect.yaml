@@ -147,6 +147,10 @@ payload:
   - DOMAIN-SUFFIX,cncbinternational.com
   - DOMAIN-SUFFIX,cncbi.com.hk
   - DOMAIN-SUFFIX,cncbi.cn
+  - DOMAIN-SUFFIX,aastocks.com
+  - DOMAIN-SUFFIX,etnet.com.hk
+  - DOMAIN-SUFFIX,infocastfn.com
+  - DOMAIN-SUFFIX,infocast.com.hk
 
   # WeChat domestic services and article assets
   - DOMAIN-SUFFIX,weixin.com
