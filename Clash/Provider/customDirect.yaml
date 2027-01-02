@@ -152,6 +152,12 @@ payload:
   - DOMAIN-SUFFIX,infocastfn.com
   - DOMAIN-SUFFIX,infocast.com.hk
 
+  # ZA Bank / 众安银行
+  - DOMAIN-SUFFIX,za.group
+  - DOMAIN-SUFFIX,za.insure
+  - DOMAIN-SUFFIX,zabank.com.hk
+  - DOMAIN-SUFFIX,zhongan.io
+
   # WeChat domestic services and article assets
   - DOMAIN-SUFFIX,weixin.com
   - DOMAIN-SUFFIX,weixin.qq.com
